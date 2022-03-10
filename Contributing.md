@@ -15,4 +15,4 @@ Ms. Ruth Corn, US EPA COR; Dr. Daniel Young, US EPA TOCOR.
 ### Contractor Software Testing IV&V
 
 Dr. Raghuraman Venkatapathy, Pegasus, provides lead server and IV&V support for this tool.
-Mr. Jacob Specht, Global Quality Corporation, provides co-lead IV&V and co-server support for this tool.
+Mr. Jacob Specht, Global Quality Corporation, provides co-lead IV&V and co-server support for this tool. specht.jacob@epa.gov and jacob@gqc.com.
